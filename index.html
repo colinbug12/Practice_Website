@@ -2,13 +2,36 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Styled Interactive Site</title>
+    <title>Interactive Accordion</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="card">
-      <h1 id="greeting">Hello!</h1>
-      <button id="myButton">Toggle Dark Mode</button>
+    <div class="accordion">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="accordion-item">
+        <button class="accordion-header">What is HTML?</button>
+        <div class="accordion-content">
+          <p>HTML provides the basic structure and content of a webpage.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">What does CSS do?</button>
+        <div class="accordion-content">
+          <p>CSS controls the layout, colors, fonts, and visual styling.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">Why use JavaScript?</button>
+        <div class="accordion-content">
+          <p>
+            JavaScript adds interactivity, logic, and dynamic updates to the
+            page.
+          </p>
+        </div>
+      </div>
     </div>
 
     <script src="script.js"></script>
